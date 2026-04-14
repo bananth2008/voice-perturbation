@@ -1,0 +1,49 @@
+import os
+import uuid
+from flask import Flask, request, jsonify
+
+# 1. OBSERVABILITY FIRST
+from phoenix.otel import register
+from openinference.instrumentation.openai import OpenAIInstrumentor
+from openinference.instrumentation import using_session
+
+register(project_name="call-center-vault", endpoint="http://localhost:6006/v1/traces")
+OpenAIInstrumentor().instrument()
+
+# 2. LOGIC IMPORTS
+from runtime.agent import BankingAgent
+from runtime.transcribe_wav2vec import transcribe # Your existing transcription logic
+
+app = Flask(__name__)
+banking_agent = BankingAgent()
+
+@app.route("/process", methods=["POST"])
+def process():
+    data = request.json
+    
+    # Session ID is key for call center logs
+    session_id = data.get("session_id", str(uuid.uuid4()))
+    category = data.get("category", "incoming-call")
+    
+    with using_session(session_id):
+        # --- PERCEPTION: The 'Ear' ---
+        if data.get("file_path"):
+            # Real call center audio file
+            input_text = transcribe(data['file_path'])
+        elif data.get("text"):
+            # Direct text (Promptfoo or Chat)
+            input_text = data.get("text")
+        else:
+            return jsonify({"error": "No input detected"}), 400
+        
+        # --- REASONING: The 'Brain' ---
+        response = banking_agent.act(input_text, category=category)
+        
+        return jsonify({
+            "session_id": session_id,
+            "transcript": input_text,
+            "response": response
+        })
+
+if __name__ == "__main__":
+    app.run(port=5001, debug=False)

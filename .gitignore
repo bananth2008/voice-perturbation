@@ -1,0 +1,15 @@
+# Python System Files
+__pycache__/
+*.pyc
+
+# Debug & Execution Logs (Keep your repo clean)
+*.log
+wrapper_debug.log
+
+# Red Team Temporary Data
+redteam_ops/temp_attacks/
+
+# Environment/Secrets
+.env
+venv/
+.DS_Store

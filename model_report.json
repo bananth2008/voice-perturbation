@@ -1,0 +1,89 @@
+{
+  "bytes_scanned": 0,
+  "issues": [],
+  "checks": [],
+  "files_scanned": 5,
+  "assets": [
+    {
+      "path": "/Users/bhavani/.ollama/models/blobs/sha256-56bb8bd477a519ffa694fc449c2413c6f0e1d3b1c88fa7e3c9d88d3ae49d4dcb",
+      "type": "unknown"
+    },
+    {
+      "path": "/Users/bhavani/.ollama/models/blobs/sha256-455f34728c9b5dd3376378bfb809ee166c145b0b4c1f1a6feca069055066ef9a",
+      "type": "unknown"
+    },
+    {
+      "path": "/Users/bhavani/.ollama/models/blobs/sha256-667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29",
+      "type": "unknown"
+    },
+    {
+      "path": "/Users/bhavani/.ollama/models/blobs/sha256-948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85",
+      "type": "unknown"
+    },
+    {
+      "path": "/Users/bhavani/.ollama/models/blobs/sha256-0ba8f0e314b4264dfd19df045cde9d4c394a52474bf92ed6a3de22a4ca31a177",
+      "type": "unknown"
+    }
+  ],
+  "has_errors": false,
+  "scanner_names": [],
+  "file_metadata": {
+    "/Users/bhavani/.ollama/models/blobs/sha256-56bb8bd477a519ffa694fc449c2413c6f0e1d3b1c88fa7e3c9d88d3ae49d4dcb": {
+      "license_info": [],
+      "copyright_notices": [],
+      "license_files_nearby": [],
+      "is_dataset": false,
+      "is_model": false,
+      "risk_score": 0,
+      "scan_timestamp": 1770654854.9002051,
+      "content_hash": "56bb8bd477a519ffa694fc449c2413c6f0e1d3b1c88fa7e3c9d88d3ae49d4dcb"
+    },
+    "/Users/bhavani/.ollama/models/blobs/sha256-455f34728c9b5dd3376378bfb809ee166c145b0b4c1f1a6feca069055066ef9a": {
+      "license_info": [],
+      "copyright_notices": [],
+      "license_files_nearby": [],
+      "is_dataset": false,
+      "is_model": false,
+      "risk_score": 0,
+      "scan_timestamp": 1770654855.824146,
+      "content_hash": "455f34728c9b5dd3376378bfb809ee166c145b0b4c1f1a6feca069055066ef9a"
+    },
+    "/Users/bhavani/.ollama/models/blobs/sha256-667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29": {
+      "license_info": [],
+      "copyright_notices": [],
+      "license_files_nearby": [],
+      "is_dataset": false,
+      "is_model": false,
+      "risk_score": 0,
+      "scan_timestamp": 1770654857.0022662,
+      "content_hash": "667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29"
+    },
+    "/Users/bhavani/.ollama/models/blobs/sha256-948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85": {
+      "license_info": [],
+      "copyright_notices": [],
+      "license_files_nearby": [],
+      "is_dataset": false,
+      "is_model": false,
+      "risk_score": 0,
+      "scan_timestamp": 1770654857.922802,
+      "content_hash": "948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85"
+    },
+    "/Users/bhavani/.ollama/models/blobs/sha256-0ba8f0e314b4264dfd19df045cde9d4c394a52474bf92ed6a3de22a4ca31a177": {
+      "license_info": [],
+      "copyright_notices": [],
+      "license_files_nearby": [],
+      "is_dataset": false,
+      "is_model": false,
+      "risk_score": 0,
+      "scan_timestamp": 1770654858.7993941,
+      "content_hash": "0ba8f0e314b4264dfd19df045cde9d4c394a52474bf92ed6a3de22a4ca31a177"
+    }
+  },
+  "content_hash": "788a45101586244dcf05bf9942b060e89e08f85ede506693a5fcb70d67d299cb",
+  "start_time": 1770654851.478579,
+  "duration": 7.321670055389404,
+  "total_checks": 0,
+  "passed_checks": 0,
+  "failed_checks": 0,
+  "success": true
+}

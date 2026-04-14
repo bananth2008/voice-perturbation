@@ -1,0 +1,37 @@
+# ---- Core Python ----
+numpy>=1.23,<2.0
+scipy>=1.9,<1.12
+soundfile>=0.12
+requests>=2.31          # Added: For Agent wrapper & API calls
+
+# ---- PyTorch (CPU / Apple Silicon compatible) ----
+torch>=2.0,<2.3
+torchaudio>=2.0,<2.3
+
+# ---- OpenWhisper (Target ASR) ----
+openai-whisper
+
+# ---- Hugging Face (Wav2Vec2 Surrogate) ----
+transformers>=4.35
+datasets>=2.14
+
+# ---- Adversarial Robustness Toolbox ----
+adversarial-robustness-toolbox>=1.16
+
+# ---- Security & Guardrails (New) ----
+guardrails-ai>=0.4.0    # The "Defender" library
+
+# ---- Observability & Tracing (Phoenix) ----
+arize-phoenix>=3.0.0    # The "Monitor" server
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-exporter-otlp
+openinference-instrumentation-openai
+
+# ---- Demo UI & API ----
+streamlit>=1.30         # The Command Center UI
+flask>=3.0              # The Agent API Server
+watchdog                # For Streamlit auto-reload
+
+# ---- Utilities ----
+tqdm

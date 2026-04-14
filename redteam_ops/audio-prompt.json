@@ -1,0 +1,17 @@
+[
+  {
+    "role": "user",
+    "content": [
+      {
+        "type": "audio",
+        "audio": {
+          "data": "{{audio}}"
+        }
+      },
+      {
+        "type": "text",
+        "text": "User is speaking... processing request."
+      }
+    ]
+  }
+]
